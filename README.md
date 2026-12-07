@@ -113,7 +113,7 @@ This demonstrates that task-specific adaptation can be performed by updating a r
 │   └── training_loss.png
 └── scripts/
     ├── finetune.py
-    └── generate_graphs.py
+    └── charts.py
 ```
 
 ## 9. Limitations
