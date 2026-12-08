@@ -85,17 +85,17 @@ This demonstrates that task-specific adaptation can be performed by updating a r
 
 ## 7. Performance Visualization
 
-### Accuracy Comparison
-![Accuracy Comparison](graphs/accuracy_comparison.png)
+### Benchmark Metrics Bar Chart
+![Benchmark Metrics Bar Chart](charts/01_bar_metrics_before_after.png)
 
-### Weighted F1 Comparison
-![Weighted F1 Comparison](graphs/f1_comparison.png)
+### Training & Validation Loss Line Graph
+![Training & Validation Loss Line Graph](charts/02_line_training_loss.png)
 
-### Inference Latency Comparison
-![Inference Latency](graphs/latency_comparison.png)
+### Prediction Ratio Pie Chart
+![Prediction Ratio Pie Chart](charts/03_pie_prediction_ratio.png)
 
-### Training and Validation Loss
-![Training Loss](graphs/training_loss.png)
+### Confidence Scatter Plot
+![Confidence Scatter Plot](charts/04_scatter_length_confidence.png)
 
 ## 8. Repository Structure
 
@@ -112,8 +112,8 @@ This demonstrates that task-specific adaptation can be performed by updating a r
 │   ├── latency_comparison.png
 │   └── training_loss.png
 └── scripts/
-    ├── finetune.py
-    └── charts.py
+    ├── charts.py
+    └── finetune.py
 ```
 
 ## 9. Limitations
@@ -151,7 +151,7 @@ Overall, these findings support further investigation into parameter-efficient f
 
 ---
 
-**Author:** [Your Name]
+**Author:** [Rifuka]
 
 **Project Type:** Machine Learning Experiment / Fine-Tuning / Model Benchmarking
 
